@@ -9,7 +9,7 @@ license 'GPL-3.0-or-later'
 
 name 'rsg-scratchcards'
 description 'Old western scratch cards for RSG Framework'
-version '3.0.1'
+version '3.0.2'
 
 shared_scripts { '@rsg-core/shared/locale.lua', 'shared/config.lua' }
 client_scripts { 'client/client.lua' }

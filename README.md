@@ -1,4 +1,4 @@
-# rsg-scratchcards 3.0.1
+# rsg-scratchcards 3.0.2
 
 Old western "match three" scratch cards for the RSG Framework. Requires `rsg-core`, `rsg-inventory` and `oxmysql`. Full details in [DOCS.md](DOCS.md).
 

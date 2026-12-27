@@ -1,11 +1,11 @@
-# rsg-scratchcards 3.0.1 - Technical Documentation
+# rsg-scratchcards 3.0.2 - Technical Documentation
 
 ## Summary
 Western themed "match three" scratch cards. Players use an item and scratch nine panels for cash. All results and payments are decided by the server.
 
 | | |
 |---|---|
-| Version | 3.0.1 |
+| Version | 3.0.2 |
 | Dependencies | rsg-core, rsg-inventory, oxmysql |
 | Optional | rsg-log |
 | Database tables | rsg_scratchcards |
